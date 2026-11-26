@@ -1,0 +1,12 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Diagrama de Classes">
+    <mxGraphModel dx="1000" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850">
+      <root>
+        <mxCell id="0"/><mxCell id="1" parent="0"/>
+        <mxCell id="usuario" value="&lt;b&gt;Usuario&lt;/b&gt;&lt;hr&gt;- id: int&lt;br&gt;- nome: varchar&lt;br&gt;- email: varchar&lt;br&gt;- senha: varchar&lt;hr&gt;+ cadastrar()&lt;br&gt;+ listar()&lt;br&gt;+ buscarPorId()&lt;br&gt;+ atualizar()&lt;br&gt;+ excluir()&lt;br&gt;+ login()" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="1"><mxGeometry x="120" y="170" width="300" height="300" as="geometry"/></mxCell>
+        <mxCell id="usoia" value="&lt;b&gt;UsoIA&lt;/b&gt;&lt;hr&gt;- id: int&lt;br&gt;- usuarioId: int&lt;br&gt;- sistema: varchar&lt;br&gt;- tipo: enum&lt;br&gt;- finalidade: varchar&lt;br&gt;- tecnologia: varchar&lt;br&gt;- nivelRisco: enum&lt;br&gt;- revisaoHumana: boolean&lt;hr&gt;+ cadastrar()&lt;br&gt;+ listar()&lt;br&gt;+ buscarPorId()&lt;br&gt;+ atualizar()&lt;br&gt;+ excluir()&lt;br&gt;+ resumoRiscos()" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="1"><mxGeometry x="620" y="150" width="340" height="370" as="geometry"/></mxCell>
+        <mxCell id="rel" value="registra 1 : N" style="endArrow=ERmany;startArrow=ERone;html=1;rounded=0;" edge="1" parent="1" source="usuario" target="usoia"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

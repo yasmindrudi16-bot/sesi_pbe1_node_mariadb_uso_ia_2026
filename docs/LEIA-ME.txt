@@ -1,0 +1,1 @@
+O arquivo diagrama_classes.png atende ao requisito do diagrama de classes.\nO arquivo diagrama_classes.drawio pode ser aberto e editado em https://app.diagrams.net/.\nA imagem do MER/DER mencionada no enunciado não veio anexada nesta conversa; coloque-a nesta pasta se sua professora exigir o arquivo original.\n
